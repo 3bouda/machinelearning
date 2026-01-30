@@ -1,0 +1,6 @@
+@echo off
+echo Starting Deep Learning Project Environment...
+call .venv\Scripts\activate
+echo Opening Notebook...
+jupyter notebook project_dl.ipynb
+pause
